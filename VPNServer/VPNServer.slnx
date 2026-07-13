@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="VPNServer.Dashboard/VPNServer.Dashboard.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="VPNServer.Engine/VPNServer.Engine.csproj" />
+  <Project Path="VPNServer.Management.Api/VPNServer.Management.Api.csproj" />
+</Solution>

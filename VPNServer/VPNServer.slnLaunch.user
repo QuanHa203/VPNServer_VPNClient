@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "VPNServer.Engine\\VPNServer.Engine.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "VPNServer.Management.Api\\VPNServer.Management.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "VPNServer.Dashboard\\VPNServer.Dashboard.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

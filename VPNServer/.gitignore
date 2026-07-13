@@ -1,0 +1,12 @@
+/.vs
+
+/VPNServer.Dashboard/.vscode/
+/VPNServer.Dashboard/obj/
+/VPNServer.Dashboard/node_modules/
+
+/VPNServer.Engine/bin/
+/VPNServer.Engine/obj/
+
+/VPNServer.Management.Api/bin/
+/VPNServer.Management.Api/obj/
+/VPNServer.Management.Api/Properties/
